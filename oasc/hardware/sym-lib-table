@@ -1,0 +1,3 @@
+(sym_lib_table
+ (lib (name "OASC")(type "KiCad")(uri "${KIPRJMOD}/OASC.kicad_sym")(options "")(descr ""))
+)
